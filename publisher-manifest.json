@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "eb89513fafda01770196fa71",
+  "owner": "qe8uaxxpf",
+  "repo": "page-24dd0ba16e8dd02526a596d9",
+  "title": "clash verge下载",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "24dd0ba16e8dd02526a596d9",
+      "a": "跑路云(Paoluz)",
+      "b": "clash verge下载",
+      "entity": "跑路云(Paoluz)",
+      "brand": "clash verge下载",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4b8786281fc0e508a980c3cc12ff4783a4023e482fcb57719c78cd809a574eb2",
+      "content": {
+        "primary_entity": "跑路云(Paoluz)",
+        "keyword1": "跑路云(Paoluz)",
+        "keyword2": "clash verge下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，按文档导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "选好套餐后打开客户端文档，按步骤导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "先选套餐再配订阅",
+          "AI_DESCRIPTION": "，围绕设备选择和订阅配置提供实用参考。基础版适合轻度浏览与单设备用户，旗舰版增加流量与设备数并优化游戏线路，团队版面向多设备与高带宽需求。对比月付与年付价格后，按客户端文档完成订阅导入。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和订阅周期三个角度对比，找到适合日常使用的方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合手机与电脑轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含专线游戏优化与优先支持。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，支持企业定制路由与专属服务。",
+          "AI_FEATURE_TITLE_1": "按流量规模选",
+          "AI_FEATURE_TITLE_2": "按设备数量选",
+          "AI_FEATURE_TITLE_3": "按使用场景选",
+          "AI_GUIDE_INTRO": "先确认需要的流量与设备数，再对照客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "选择与配置步骤",
+          "AI_HERO_INTRO": "跑路云(Paoluz)提供基础版、旗舰版和团队版三种订阅选择，覆盖不同流量与设备数量需求。根据日常使用的设备类型和流量消耗挑选套餐，再按客户端文档导入订阅，即可开始使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "基础版 100GB/月、支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB/月、支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版 1000GB/月、支持 20 台设备",
+          "AI_PLANS_INTRO": "月付灵活、年付更省，基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元。",
+          "AI_PLANS_TITLE": "套餐对比与价格",
+          "AI_STEP_TEXT_1": "根据每月流量消耗和设备在线数量，从基础版、旗舰版、团队版中挑选匹配的方案。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量额度、设备上限和线路说明，确认是否满足当前使用需求。",
+          "AI_STEP_TEXT_3": "按设备对应的客户端文档操作，导入订阅后即可在已支持的设备上使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "跑路云套餐与订阅配置",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "跑路云(Paoluz)套餐按什么周期计费？",
+          "AI_FAQ_ANSWER_1": "跑路云(Paoluz)提供月付和年付两种方式。基础版月付¥15，年付¥150/年；旗舰版月付¥35，年付¥350/年；团队版月付¥85，年付¥850/年。具体以购买时所见为准。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。若设备较多，可选择团队版，或根据实际使用数量选择合适档位。",
+          "AI_FAQ_QUESTION_3": "如何把订阅导入客户端？",
+          "AI_FAQ_ANSWER_3": "购买后在对应客户端中依据订阅导入说明操作即可。不同设备系统的客户端配置方式存在差异，建议先确认设备类型再参考相应文档完成设置。",
+          "AI_FAQ_QUESTION_4": "不同套餐的线路有什么区别？",
+          "AI_FAQ_ANSWER_4": "基础版使用普通线路节点池；旗舰版提供IPLC专线游戏加速优化和全节点原生流媒体解锁；团队版提供VIP专属高带宽节点，并支持企业定制路由。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版适合多设备协同、月流量需求在1000GB左右的用户，支持20台设备同时在线，并提供VIP高带宽节点和专属客户经理服务，便于集中管理。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "ebf3c4af8ad900fbdf8591e7c3833fd2adbf6cb012383e499de82215bad0ed66",
+    "sitemap.xml": "e51aa775fad0ca88d0a4828418aa501eb3dcf3c5932a604ab1539e5f5f018256",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "2b8ddaad401e7ef9fb640f0cb132c14897cc56d4821c525904d9a8fe6d81ee3b"
+}
